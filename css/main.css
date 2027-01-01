@@ -308,6 +308,7 @@ button, input, select, textarea {
 .home-process-list-item-ttl{
   font-size: 1.2rem;
   font-weight: bold;
+  line-height: 2rem;
 }
 .home-process-list-item-txt{
   margin-left: -2.5rem;
