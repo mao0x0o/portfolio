@@ -292,33 +292,37 @@ button, input, select, textarea {
 }
 .home-process-list{
   display: flex;
-  gap: 1rem;
-  margin-left: 5rem;
-  padding-left: 0;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
   list-style: none;
   counter-reset: process;
 }
 .home-process-list-item{
   position: relative;
-  padding-right: 5rem;
+  flex: 1 1 0;
+  min-width: 0;
   counter-increment: process;
+  padding-left: 2.5rem;
 }
 .home-process-list-item::before {
   content: counter(process);
   position: absolute;
   top: -0.5rem;
-  left: -2.5rem;
+  left: 0;
   font-family: 'Crimson Text', serif;
   font-size: 3rem;
   font-style: italic;
   font-weight: 400;
-  color: #151515;
   line-height: 1;
+  color: #151515;
 }
 .home-process-list-item-ttl{
-  margin: 0;
   font-size: 1.2rem;
   font-weight: bold;
+  white-space: nowrap;
+  margin: 0;
   line-height: 1.5;
 }
 .home-process-list-item-txt{
@@ -631,17 +635,10 @@ button, input, select, textarea {
   /* process */
   .home-process-list{
     flex-direction: column;
-    margin-left: 0;
+    gap: 2rem;
   }
   .home-process-list-item {
-    padding-right: 0;
-    padding-left: 2.5rem;
-  }
-  .home-process-list-item::before {
-    left: 0;
-  }
- .home-process-list-item-txt {
-    margin-left: 0;
+    flex: none;
   }
 
   /* works.html */
