@@ -593,6 +593,11 @@ button, input, select, textarea {
 
 /* スマホ向け */
 @media screen and (max-width: 767px) {
+  html{
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
   /* index.html */
   /* works */
   .home-works-list {
