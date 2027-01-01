@@ -294,9 +294,12 @@ button, input, select, textarea {
   display: flex;
   gap: 1rem;
   margin-left: 5rem;
+  line-height: normal;
 }
 .home-process-list-item{
   padding-right: 5rem;
+  line-height: normal;
+  display: list-item;
 }
 .home-process-list-item::marker {
   font-family: 'Crimson Text', BlinkMacSystemFont, serif;
