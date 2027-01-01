@@ -7,13 +7,10 @@
     <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
-    <link href="css/swiper.min.css" rel="stylesheet" />
-    <link href="css/main.css" rel="stylesheet" />
-    <script src="js/swiper-bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
     <script src="js/main.js" defer></script>
 
     <title>Portfolio</title>
@@ -22,11 +19,13 @@
 <body id="top">
     <header class="site-header" id="navArea">
         <nav class="site-nav">
-            <div class="site-nav-home"><a href="#top" class="scroll-link close-menu">Portfolio</a></div>
+            <div class="site-nav-home"><a href="index.html" class="scroll-link close-menu">portfolio</a></div>
             <ul class="site-nav-menu">
-                <li><a href="#works" class="scroll-link close-menu">Works</a></li>
-                <li><a href="#about" class="scroll-link close-menu">About</a></li>
-                <li><a href="#contact" class="scroll-link close-menu">Contact</a></li>
+                <li><a href="works.html" class="scroll-link close-menu">works</a></li>
+                <li><a href="#skills" class="scroll-link close-menu">skills</a></li>
+                <li><a href="#about" class="scroll-link close-menu">about</a></li>
+                <li><a href="#process" class="scroll-link close-menu">process</a></li>
+                <li><a href="#contact" class="scroll-link close-menu">contact</a></li>
             </ul>
         </nav>
         <div class="toggle_btn pc_none">
@@ -36,205 +35,126 @@
         </div>
         <div id="mask"></div>
     </header>
+
     <main>
-        <section class="home-main-content">
-            <div class="home-main-content-img swiper">
-                <div class="swiper-wrapper">
-                    <div class="slide-img swiper-slide"><a href="#works" class="scroll-link close-menu"><img src="images/slide/slide-01.png" alt="ラジオ番組紹介フライヤー"></a></div>
-                    <div class="slide-img swiper-slide"><a href="#works" class="scroll-link close-menu"><img src="images/slide/slide-02.png" alt="講座ランディングページヘッダー"></a></div>
-                    <div class="slide-img swiper-slide"><a href="#works" class="scroll-link close-menu"><img src="images/slide/slide-03.png" alt="会員募集キャンペーンチラシ"></a></div>
-                </div>
-                <div class="swiper-pagination"></div>
-            </div>
-            <div class="home-main-content-text">
-                <div class="catchphrase">
-                    デザインで、<br>あなたの課題を<br class="sp_none">サポート
-                </div>
-                <div class="home-main-content-text-link">
-                    <a href="#works" class="scroll-link close-menu link"><img src="images/icon/arrow_forward.svg" alt="右矢印" class="icon"><span class="text">実績一覧を見る</span></a>
-                </div>
-            </div>
+        <section class="home-mainImg">
+            <h1><img src="images/top_mainImg.png" alt="想いと目的に寄り添い、伝わるデザインを。" class="home-mainImg-img"></h1>
         </section>
+
         <section class="home-works" id="works">
-            <span class="home-works-title">Works</span>
-            <div class="home-works-content">
-                <ul class="home-works-list gallery">
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-01.png" alt="ラジオ番組紹介フライヤー" data-gallery="1"></a><span>ラジオ番組紹介フライヤー</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-02.png" alt="講座ランディングページヘッダー" data-gallery="2"></a><span>講座ランディングページヘッダー</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-03.png" alt="電子書籍表紙" data-gallery="3"></a><span>電子書籍表紙</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-04.png" alt="会員募集キャンペーンチラシ" data-gallery="4"></a><span>会員募集キャンペーンチラシ</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-05.png" alt="美容健康サロンキャンペーンチラシ" data-gallery="5"></a><span>美容健康サロンキャンペーンチラシ</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-06.png" alt="不動産会社名刺" data-gallery="6"></a><span>不動産会社名刺</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-07.png" alt="漫画家オーディションページデザイン" data-gallery="7"></a><span>漫画家オーディションページデザイン</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-08.png" alt="コミックス発売記念グッズ用オリジナルロゴ" data-gallery="8"></a><span>コミックス発売記念グッズ用<br>オリジナルロゴ</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-09.png" alt="コミックス宣伝用電車ドアステッカー" data-gallery="9"></a><span>コミックス宣伝用電車ドアステッカー</span></li>
-                    <li class="home-works-list-item"><a href="javascript:void(0);" class="item-img"><img src="images/works/works-thumb-10.png" alt="コミックス紹介用SNS広告バナー" data-gallery="10"></a><span>コミックス紹介用SNS広告バナー</span></li>
-                </ul>
-                <div id="popup" class="popup">
-                    <div class="popup-content">
-                        <span class="close">&times;</span>
-                        <div class="popup-inner">
-                            <div id="popup-img" class="popup-img"></div>
-                            <button id="prev" class="nav-btn">&#10094;</button>
-                            <button id="next" class="nav-btn">&#10095;</button>
-                        </div>
-                        <div id="popup-text" class="popup-gallery"></div>
+            <h2 class="home-works-title">works</h2>
+            <ul class="home-works-list gallery">
+                <li class="home-works-list-item">
+                    <a href="works01.html" class="home-works-list-item-img"><img src="images/works_01_list.jpg" alt="アニメキャンペーンバナー" data-gallery="1"></a>
+                    <div class="home-works-list-item-txt">
+                        <h3 class="home-works-list-item-ttl">アニメキャンペーンバナー</h3>
+                        <span class="home-works-list-item-category">バナー</span>
                     </div>
-                </div>
-                <div id="popup-data" style="display:none;">
-                    <div id="gallery1">
-                        <div class="slide"><img src="images/works/works-img-01_01.jpg" alt="ラジオ番組紹介フライヤー"></div>
-                        <div class="text">
-                            <div class="title">ラジオ番組紹介フライヤー</div>
-                            <div class="data">2025年9月</div>
-                            <div class="point">番組のコンセプトを重視した、高級感のあるデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>チラシ</span><span>コンペ当選</span></div>
-                        </div>
+                </li>
+                <li class="home-works-list-item">
+                    <a href="works05.html" class="home-works-list-item-img"><img src="images/works_05_list.jpg" alt="コミックス宣伝用電車ドアステッカー" data-gallery="2"></a>
+                    <div class="home-works-list-item-txt">
+                        <h3 class="home-works-list-item-ttl">コミックス宣伝用電車ドアステッカー</h3>
+                        <span class="home-works-list-item-category">ステッカー</span>
                     </div>
-                    <div id="gallery2">
-                        <div class="slide"><img src="images/works/works-img-02_01.jpg" alt="講座ランディングページヘッダー パソコン用"></div>
-                        <div class="slide"><img src="images/works/works-img-02_02.jpg" alt="講座ランディングページヘッダー スマホ用"></div>
-                        <div class="slide"><img src="images/works/works-img-02_03.jpg" alt="講座ランディングページヘッダー Facebook用"></div>
-                        <div class="text">
-                            <div class="title">講座ランディングページヘッダー</div>
-                            <div class="data">2025年9月</div>
-                            <div class="point">女性をターゲットに、明るく清潔感のある美しいデザインを提案しました。パソコン用、スマホ用、Facebook用があります。</div>
-                            <div class="categoly"><span>Photoshop</span><span>ヘッダー</span><span>コンペ当選</span></div>
-                        </div>
+                </li>
+                <li class="home-works-list-item">
+                    <a href="works07.html" class="home-works-list-item-img"><img src="images/works_07_list.jpg" alt="ラジオ番組紹介フライヤー" data-gallery="3"></a>
+                    <div class="home-works-list-item-txt">
+                        <h3 class="home-works-list-item-ttl">ラジオ番組紹介フライヤー</h3>
+                        <span class="home-works-list-item-category">チラシ</span>
                     </div>
-                    <div id="gallery3">
-                        <div class="slide"><img src="images/works/works-img-03_01.jpg" alt="電子書籍表紙"></div>
-                        <div class="text">
-                            <div class="title">電子書籍表紙</div>
-                            <div class="data">2025年6月</div>
-                            <div class="point">初心者向けに丸みを帯びた優しいデザインと、簡潔なキャッチコピーを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>表紙</span><span>コンペ当選</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery4">
-                        <div class="slide"><img src="images/works/works-img-04_01.jpg" alt="会員募集キャンペーンチラシ 表面"></div>
-                        <div class="slide"><img src="images/works/works-img-04_02.jpg" alt="会員募集キャンペーンチラシ 裏面"></div>
-                        <div class="text">
-                            <div class="title">会員募集キャンペーンチラシ</div>
-                            <div class="data">2025年6月</div>
-                            <div class="point">キャンペーンの特徴が伝わりやすく、明るく元気な印象を与えるデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>チラシ</span><span>コンペ当選</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery5">
-                        <div class="slide"><img src="images/works/works-img-05_01.jpg" alt="美容健康サロンキャンペーンチラシ 表面"></div>
-                        <div class="slide"><img src="images/works/works-img-05_02.jpg" alt="美容健康サロンキャンペーンチラシ 裏面"></div>
-                        <div class="text">
-                            <div class="title">美容健康サロンキャンペーンチラシ</div>
-                            <div class="data">2025年5月</div>
-                            <div class="point">健康的でナチュラルなイメージを与えつつ、お得感を感じさせるデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>チラシ</span><span>コンペ上位提案選出</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery6">
-                        <div class="slide"><img src="images/works/works-img-06_01.jpg" alt="不動産会社名刺"></div>
-                        <div class="text">
-                            <div class="title">不動産会社名刺</div>
-                            <div class="data">2025年4月</div>
-                            <div class="point">外装に使われていたカエルを取り入れ、明るくインパクトのあるデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>名刺</span><span>コンペ上位提案選出</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery7">
-                        <div class="slide"><img src="images/works/works-img-07_01.png" alt="漫画家オーディションページデザイン"></div>
-                        <div class="text">
-                            <div class="title">漫画家オーディションページデザイン</div>
-                            <div class="data">2023年6月</div>
-                            <div class="point">2021年に開始された年次プロジェクトで、更新が容易なベースを制作し、応募ポイントを色で強調したデザインを提案しました。画像は2023年度版です。</div>
-                            <div class="categoly"><span>Photoshop</span><span>Webデザイン</span><span>出版社</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery8">
-                        <div class="slide"><img src="images/works/works-img-08_01.jpg" alt="コミックス発売記念グッズ用オリジナルロゴ"></div>
-                        <div class="slide"><img src="images/works/works-img-08_02.jpg" alt="コミックス発売記念グッズ用オリジナルロゴ バナー"></div>
-                        <div class="text">
-                            <div class="title">コミックス発売記念グッズ用オリジナルロゴ</div>
-                            <div class="data">2023年3月</div>
-                            <div class="point">コミックスのタイトルに基づいた「夜」と「キャンプ」をテーマにデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>ロゴ</span><span>出版社</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery9">
-                        <div class="slide"><img src="images/works/works-img-09_01.jpg" alt="コミックス宣伝用電車ドアステッカー"></div>
-                        <div class="slide"><img src="images/works/works-img-09_02.jpg" alt="コミックス宣伝用電車ドアステッカー サンプル"></div>
-                        <div class="text">
-                            <div class="title">コミックス宣伝用電車ドアステッカー</div>
-                            <div class="data">2023年1月</div>
-                            <div class="point">イラストを全面に使用してインパクトを出し、人気シリーズの完結と販売部数の多さを強調するデザインを提案しました。</div>
-                            <div class="categoly"><span>Illustrator</span><span>ステッカー</span><span>出版社</span></div>
-                        </div>
-                    </div>
-                    <div id="gallery10">
-                        <div class="slide"><img src="images/works/works-img-10_01.jpg" alt="コミックス紹介用SNS広告バナー 1枚目"></div>
-                        <div class="slide"><img src="images/works/works-img-10_02.jpg" alt="コミックス紹介用SNS広告バナー 2枚目"></div>
-                        <div class="slide"><img src="images/works/works-img-10_03.jpg" alt="コミックス紹介用SNS広告バナー 3枚目"></div>
-                        <div class="slide"><img src="images/works/works-img-10_04.jpg" alt="コミックス紹介用SNS広告バナー 4枚目"></div>
-                        <div class="text">
-                            <div class="title">コミックス紹介用SNS広告バナー</div>
-                            <div class="data">2021年2月</div>
-                            <div class="point">コミックスの特徴が伝わるコマをピックアップし、背景を着色することで、1枚1枚にインパクトを持たせるデザインを提案しました。</div>
-                            <div class="categoly"><span>Photoshop</span><span>バナー</span><span>出版社</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                </li>
+            </ul>
+            <p class="home-works-list-item-link"><a href="works.html" class="txtLink">＞制作実績一覧を見る</a></p>
         </section>
+
+        <section class="home-skills" id="skills">
+            <h2 class="home-skills-title">skills</h2>
+            <ul class="home-skills-list">
+                <li class="home-skills-list-item">
+                    <h3 class="home-skills-list-item-ttl">Design</h3>
+                    <ul>
+                        <li><p class="home-skills-list-item-category">Webデザイン</p>
+                            <ul>
+                                <li class="home-skills-list-item-txt">バナー</li>
+                                <li class="home-skills-list-item-txt">Web・SNS広告</li>
+                                <li class="home-skills-list-item-txt">ECサイト用画像</li>
+                            </ul>
+                        </li>
+                        <li><p class="home-skills-list-item-category mt">グラフィックデザイン</p>
+                            <ul>
+                                <li class="home-skills-list-item-txt">チラシ</li>
+                                <li class="home-skills-list-item-txt">ポスター</li>
+                                <li class="home-skills-list-item-txt">名刺</li>
+                                <li class="home-skills-list-item-txt">POP</li>
+                                <li class="home-skills-list-item-txt">電子書籍表紙</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="home-skills-list-item">
+                    <h3 class="home-skills-list-item-ttl">Tools</h3>
+                    <ul>
+                        <li class="home-skills-list-item-txt">Photoshop</li>
+                        <li class="home-skills-list-item-txt">Illustrator</li>
+                    </ul>
+                </li>
+                <li class="home-skills-list-item">
+                    <h3 class="home-skills-list-item-ttl">Work Skills</h3>
+                    <ul>
+                        <li class="home-skills-list-item-txt">ヒアリング</li>
+                        <li class="home-skills-list-item-txt">デザイン提案</li>
+                        <li class="home-skills-list-item-txt">修正対応</li>
+                        <li class="home-skills-list-item-txt">クライアントとのコミュニケーション</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
         <section class="home-about" id="about">
-            <span class="home-about-title">About</span>
-            <div class="home-about-content">
-                <div class="home-about-content-img">
-                    <div class="profile-img"><img src="images/profile.png" alt="プロフィール画像"></div>
-                </div>
-                <div class="home-about-content-text">
-                    <div class="profile-list">
-                        <span class="profile-list-label">活動名</span>
-                        <span class="profile-list-separator">：</span>
-                        <span class="profile-list-value">mao（本名は応募書類に記載しています）</span>
-                    </div>
-                    <div class="profile-list">
-                        <span class="profile-list-label">職種</span>
-                        <span class="profile-list-separator">：</span>
-                        <span class="profile-list-value">グラフィックデザイナー（経験4年）<br>
-                            バナー・広告デザイナー（経験4年）<br>
-                            Webデザイナー（経験8年）</span>
-                    </div>
-                    <div class="profile-list">
-                        <span class="profile-list-label">得意分野</span>
-                        <span class="profile-list-separator">：</span>
-                        <span class="profile-list-value">印刷物デザイン（ポスター、チラシ、名刺、POP）<br>
-                            オンライン広告デザイン（SNS広告、バナー広告）</span>
-                    </div>
-                    <div class="profile-list">
-                        <span class="profile-list-label">対応可能な分野</span>
-                        <span class="profile-list-separator">：</span>
-                        <span class="profile-list-value">ブランドデザイン（ロゴ）<br>
-                            レスポンシブデザイン</span>
-                    </div>
-                    <div class="profile-list">
-                        <span class="profile-list-label">主なスキル</span>
-                        <span class="profile-list-separator">：</span>
-                        <span class="profile-list-value">Photoshop、Illustrator<br>
-                            HTML/CSS<br>
-                            Figma（学修中）</span>
-                    </div>
-                </div>
+            <h2 class="home-about-title">about</h2>
+            <div class="home-about-img">
+                <img src="images/top_profile.png" alt="プロフィール画像">
+                <p>HN：mao</p>
             </div>
+            <p>Webサイトデザイン、HTML/CSSコーディングの経験を経て、現在はバナーや販促物、電子書籍の表紙など、<br>グラフィックを中心としたデザイン制作に携わっています。<br>目的やターゲットを意識し、情報を整理しながら、伝わりやすく魅力的なデザインを心がけています。</p>
         </section>
+
+        <section class="home-process" id="process">
+            <h2 class="home-process-title">process</h2>
+            <ol class="home-process-list">
+                <li class="home-process-list-item">
+                    <h3 class="home-process-list-item-ttl">ヒアリング</h3>
+                    <p class="home-process-list-item-txt">目的・ターゲット・ご要望を確認</p>
+                </li>
+                <li class="home-process-list-item">
+                    <h3 class="home-process-list-item-ttl">方向性の整理</h3>
+                    <p class="home-process-list-item-txt">情報や目的を整理し、<br>デザインの方向性を検討</p>
+                </li>
+                <li class="home-process-list-item">
+                    <h3 class="home-process-list-item-ttl">制作</h3>
+                    <p class="home-process-list-item-txt">デザイン・制作</p>
+                </li>
+                <li class="home-process-list-item">
+                    <h3 class="home-process-list-item-ttl">ブラッシュアップ</h3>
+                    <p class="home-process-list-item-txt">フィードバックをもとに修正</p>
+                </li>
+                <li class="home-process-list-item">
+                    <h3 class="home-process-list-item-ttl">納品</h3>
+                </li>
+            </ol>
+        </section>
+
         <section class="home-contact" id="contact">
-            <span class="home-contact-title">Contact</span>
-            <div class="home-contact-content">
-                <span class="text">お問い合わせは<a href="https://forms.gle/sDyE3L9Cka2ZyV8n6" target="_blank" class="link">こちら</a></span><img src="images/icon/new_window.svg" alt="別ウィンドウ" class="icon">
-            </div>
+            <h2 class="home-contact-title">contact</h2>
+            <p>お仕事のご相談・お問い合わせは<a href="https://forms.gle/sDyE3L9Cka2ZyV8n6" target="_blank" class="txtLink">こちら</a></p>
         </section>
     </main>
+
     <footer class="site-footer">
-        <div class="toppage"><a href="#top" class="link scroll-link"><img src="images/icon/top_page.svg" alt="トップページへ戻る"></a></div>
-        <div class="site-footer-content"><span class="site-footer-content-text">© 2025 mao</span></div>
+        <div><a href="#top" class="scroll-link page-top" aria-label="ページの先頭へ戻る"><span class="arrow"></span></a></div>
+        <div class="site-footer-content"><span class="site-footer-content-text">© 2027 mao</span></div>
     </footer>
 
 </body>
