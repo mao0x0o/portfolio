@@ -305,6 +305,7 @@ button, input, select, textarea {
   font-weight: 400;
   color: #151515;
   margin: 0;
+  line-height: 3rem;
 }
 .home-process-list-item-ttl{
   font-size: 1.2rem;
